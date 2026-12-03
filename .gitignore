@@ -10,6 +10,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+/3-Fundamentos_Prompt_Engineering-v2.pdf
 
 # Los datos reales se mantienen locales; solo se versionan marcadores.
 data/raw/*
